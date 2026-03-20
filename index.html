@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Restaurante Demo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #f5f5f5;
+    }
+    header {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .item {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 200px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    button {
+      background: #e63946;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍝 Restaurante Demo</h1>
+  <p>Comida deliciosa cerca de ti</p>
+</header>
+
+<section>
+  <h2>Menú</h2>
+  <div class="menu">
+    <div class="item">
+      <h3>Pizza</h3>
+      <p>8€</p>
+    </div>
+    <div class="item">
+      <h3>Pasta</h3>
+      <p>7€</p>
+    </div>
+    <div class="item">
+      <h3>Hamburguesa</h3>
+      <p>9€</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Reserva</h2>
+  <p>Llámanos o reserva por WhatsApp</p>
+  <button onclick="alert('Reserva enviada!')">Reservar</button>
+</section>
+
+</body>
+</html>
